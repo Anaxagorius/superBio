@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IT Administrator – Work Term Experience</title>
+
+<style>
+:root {
+  --bg-dark: #0b1020;
+  --bg-panel: #121a33;
+  --accent: #00e5ff;
+  --accent2: #7c7cff;
+  --text-main: #e8ecff;
+  --text-muted: #9aa3d9;
+  --danger: #ff5370;
+  --success: #3cff8f;
+}
+
+body.light {
+  --bg-dark: #f4f6ff;
+  --bg-panel: #ffffff;
+  --text-main: #1a1f3c;
+  --text-muted: #555;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1a2455, var(--bg-dark));
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+/* Animated network background */
+#network-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.25;
+  animation: drift 70s linear infinite;
+}
+
+@keyframes drift {
+  from { transform: translateY(0); }
+  to { transform: translateY(-160px); }
+}
+
+header {
+  padding: 80px 40px 60px;
+  text-align: center;
+  border-bottom: 3px solid var(--accent);
+  position: relative;
+}
+
+header h1 {
+  font-size: 3.2rem;
+  margin: 0;
+  min-height: 3.6rem;
+  letter-spacing: 2px;
+}
+
+header h2 {
+  margin-top: 15px;
+  font-weight: 300;
+  color: var(--accent);
+}
+
+#themeToggle {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  background: none;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+section {
+  padding: 50px 10%;
+}
+
+.panel {
+  background: linear-gradient(160deg, var(--bg-panel), rgba(0,0,0,0.05));
+  border: 1px solid #24306b;
+  border-radius: 14px;
+  padding: 35px;
+  margin-bottom: 40px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.panel.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.panel h3 {
+  margin-top: 0;
+  font-size: 1.9rem;
+  color: var(--accent2);
+  border-bottom: 1px solid #2a367d;
+  padding-bottom: 10px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 14px;
+  margin: 6px 6px 6px 0;
+  border-radius: 20px;
+  background: #1b2455;
+  border: 1px solid #2c3a88;
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+
+ul { line-height: 1.8; }
+.problem { color: var(--danger); font-weight: 600; }
+.highlight { color: var(--success); font-weight: 600; }
+
+/* Maturity Meter */
+.meter { margin-top: 30px; }
+
+.bar {
+  height: 22px;
+  background: #1c2455;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.fill {
+  height: 100%;
+  width: 0;
+  transition: width 2s ease;
+}
+
+.before { background: var(--danger); }
+.after { background: var(--success); }
+
+footer {
+  text-align: center;
+  padding: 40px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NETWORK BACKGROUND -->
+<svg id="network-bg">
+  <defs>
+    <pattern id="net" width="140" height="140" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="2" fill="#00e5ff"/>
+      <circle cx="130" cy="130" r="2" fill="#00e5ff"/>
+      <line x1="10" y1="10" x2="130" y2="130" stroke="#00e5ff" stroke-width="0.5"/>
+      <line x1="130" y1="10" x2="10" y2="130" stroke="#00e5ff" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#net)"/>
+</svg>
+
+<header>
+  <button id="themeToggle">🌙 / ☀️</button>
+  <h1 id="typed"></h1>
+  <h2>IT Administrator – Valley Credit Union</h2>
+</header>
+
+<section>
+
+  <div class="panel">
+    <h3>🏢 Employer</h3>
+    <p><strong>Valley Credit Union</strong><br>Annapolis Valley, Nova Scotia</p>
+    <p>
+      Valley Credit Union is a community‑focused financial institution where operational
+      stability, trust, and reliability are essential. The IT environment must support
+      secure daily operations while remaining scalable and maintainable.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h3>💼 Position</h3>
+    <p><strong>IT Administrator</strong></p>
+    <div>
+      <span class="tag">Microsoft 365</span>
+      <span class="tag">Teams &amp; Teams Phone</span>
+      <span class="tag">Inventory Management</span>
+      <span class="tag">Network Maintenance</span>
+      <span class="tag">Documentation &amp; SOPs</span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>🛠️ Work / Job Description</h3>
+    <p>
+      I provide IT support for all <strong>non‑banking IT assets and software</strong>,
+      balancing daily operational needs with long‑term improvements to structure,
+      documentation, and system reliability.
+    </p>
+    <ul>
+      <li>Microsoft 365 administration and user support</li>
+      <li>Microsoft Teams and Teams Phone configuration and troubleshooting</li>
+      <li>Inventory management of hardware and software assets</li>
+      <li>Daily and weekly network maintenance and health checks</li>
+      <li>Front‑line technical support for staff</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h3>⚠️ Duties, Responsibilities &amp; Challenges</h3>
+    <p>
+      At the beginning of the work term, the IT environment lacked formal documentation.
+      Much of the department's operational knowledge existed only as
+      <strong>institutional memory</strong>.
+    </p>
+    <ul>
+      <li class="problem">No asset tracking or inventory system</li>
+      <li class="problem">No serialized equipment records</li>
+      <li class="problem">No network diagrams</li>
+      <li class="problem">No SOPs or troubleshooting guides</li>
+      <li class="problem">No labeling standards or asset tags</li>
+    </ul>
+    <p>
+      <strong>Primary Objective:</strong><br>
+      Convert undocumented knowledge into structured, repeatable systems within a
+      <span class="highlight">5‑week work term</span>, while maintaining daily IT operations.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h3>📊 IT Maturity – Before vs After</h3>
+    <p>
+      This work term focuses on measurable improvements to IT maturity, sustainability,
+      and risk reduction.
+    </p>
+    <div class="meter">
+      <strong>Overall IT Maturity Level</strong>
+      <div class="bar"><div class="fill before" data-width="20%"></div></div>
+      <div class="bar"><div class="fill after" data-width="85%"></div></div>
+      <small>Before ⟶ After (Projected)</small>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>👨‍💻 Supervisor Biography</h3>
+    <p>
+      <strong>Patrick Moore</strong><br>
+      Born in the UK, raised in Jamaica, and later relocating to Canada, Patrick brings
+      over <strong>35 years of IT experience</strong>. He has worked in Calgary, Toronto,
+      and Nova Scotia across numerous roles.
+    </p>
+    <p>
+      Married, no children, with two dogs whom he treats like family 🐕🐕.
+      A key goal of this work term is ensuring his extensive knowledge is preserved
+      through documentation and systems.
+    </p>
+  </div>
+
+</section>
+
+<footer>
+  Designed with intent. Built with ambition. Executed with precision.
+</footer>
+
+<script>
+/* Typing effect */
+const text = "🚀 Work Term Experience Overview";
+let i = 0;
+(function type() {
+  if (i < text.length) {
+    document.getElementById("typed").textContent += text.charAt(i++);
+    setTimeout(type, 55);
+  }
+})();
+
+/* Scroll reveal */
+const panels = document.querySelectorAll('.panel');
+function reveal() {
+  panels.forEach(p => {
+    if (p.getBoundingClientRect().top < window.innerHeight - 80) {
+      p.classList.add('visible');
+    }
+  });
+}
+window.addEventListener('scroll', reveal);
+reveal();
+
+/* Maturity meter animation */
+document.querySelectorAll('.fill').forEach(bar => {
+  setTimeout(() => bar.style.width = bar.dataset.width, 900);
+});
+
+/* Dark mode toggle */
+document.getElementById("themeToggle").onclick = () => {
+  document.body.classList.toggle("light");
+};
+</script>
+
+</body>
+</html>
